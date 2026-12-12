@@ -1,0 +1,16 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.mypy_cache/
+credentials/
+*.json
+!package.json
+logs/
+data/
+*.log
+.playwright/
+chrome-profile/
